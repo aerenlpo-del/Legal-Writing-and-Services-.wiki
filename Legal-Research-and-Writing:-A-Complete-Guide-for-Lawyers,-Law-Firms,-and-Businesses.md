@@ -169,6 +169,6 @@ It ensures accurate legal advice, compliance with laws, and helps in drafting en
 
 LexisNexis, Westlaw, SCC Online, and Manupatra are widely used.
 
-5. How can outsourcing legal research and writing help?
+## 5. How can outsourcing legal research and writing help?
 
 It saves time, reduces costs, and ensures expert-level quality for law firms and corporations.
